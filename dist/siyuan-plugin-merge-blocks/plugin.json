@@ -1,0 +1,44 @@
+{
+  "name": "siyuan-plugin-merge-blocks",
+  "author": "lililqth",
+  "url": "https://github.com/lililqth/siyuan-plugin-merge-blocks",
+  "version": "0.1.1",
+  "minAppVersion": "3.8.0",
+  "kernels": [
+    "all"
+  ],
+  "backends": [
+    "all"
+  ],
+  "frontends": [
+    "all"
+  ],
+  "settingsWindow": false,
+  "disabledInPublish": true,
+  "displayName": {
+    "default": "Merge Blocks",
+    "zh_CN": "合并块",
+    "zh-CN": "合并块"
+  },
+  "description": {
+    "default": "Merge multiple selected blocks into one. Supports paragraphs, headings, code blocks, lists, list items and blockquotes.",
+    "zh_CN": "将选中的多个块合并为一个。支持段落、同级标题、代码块、列表、同一列表中的列表项和块引用。",
+    "zh-CN": "将选中的多个块合并为一个。支持段落、同级标题、代码块、列表、同一列表中的列表项和块引用。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh_CN": "README.md"
+  },
+  "i18n": [
+    "zh_CN",
+    "en_US"
+  ],
+  "icon": "icon.png",
+  "keywords": [
+    "merge",
+    "block",
+    "合并",
+    "块",
+    "多选"
+  ]
+}
