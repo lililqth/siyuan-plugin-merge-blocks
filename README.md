@@ -27,7 +27,7 @@
 
 ### 方式二：发行包
 
-`dist/siyuan-plugin-merge-blocks-0.1.1.zip` 是可直接分发的插件包，解压后把 `siyuan-plugin-merge-blocks/` 放进 `data/plugins/` 即可。
+`dist/siyuan-plugin-merge-blocks-0.1.2.zip` 是可直接分发的插件包，解压后把 `siyuan-plugin-merge-blocks/` 放进 `data/plugins/` 即可。
 
 ## 使用
 
